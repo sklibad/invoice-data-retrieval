@@ -7,10 +7,12 @@ Druh energie se určuje pomocí míry převládajících charakteristických slo
 Elektřina:
   - slovo začínající "elektřin"
   - vyskytující se textový řetězec "el. energie", případně "el.energie"
+
 Plyn:
   - slovo "plyn"
   - slovní spojení "zemní plyn"
   - název jednotek "bm3" nebo "bm³"
+
 Teplo:
   - název jednotek "gj"
   - slovo začínající "tepl"
